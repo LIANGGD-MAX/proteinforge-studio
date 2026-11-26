@@ -1,0 +1,29 @@
+# ProteinForge Studio —— 依赖清单
+# 安装: pip install -r requirements.txt
+
+# Web 界面
+gradio>=5.0,<7.0
+
+# 商业设计 SaaS API 与异步任务服务
+fastapi>=0.115,<1.0
+uvicorn>=0.30,<1.0
+
+# 3D 分子可视化
+py3Dmol>=2.4.0
+
+# 序列与结构分析
+biopython>=1.83
+numpy>=1.26
+scipy>=1.11
+
+# 分子动力学模拟（模块三）
+openmm>=8.0
+
+# 网络检索（AlphaFold DB / RCSB / UniProt）
+requests>=2.31
+
+# 图表（评分雷达图 / RMSD 曲线）
+matplotlib>=3.8
+
+# 打包
+pyinstaller>=6.0 ; python_version < "3.13"

@@ -1,0 +1,37 @@
+# 后台服务运行状态与日志
+.run/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 本地密钥与环境配置
+.env
+.env.*
+!.env.example
+
+# 运行期数据与下载缓存
+proteinforge/data/*.db
+proteinforge/data/*.db-*
+proteinforge/data/*.sqlite
+proteinforge/data/*.sqlite-*
+proteinforge/data/pdb_cache/
+proteinforge/data/autonomous_search.json
+*.log
+*.pid
+
+# 本地运行输出
+exports/
+runs/
